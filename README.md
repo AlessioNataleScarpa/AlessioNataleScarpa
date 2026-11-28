@@ -109,7 +109,3 @@ Pandas  •  NumPy  •  PostgreSQL  •  Apache Lucene  •  FastAPI  •  Dock
 
 * **LinkedIn:** [https://www.linkedin.com/](https://www.linkedin.com/in/alessio-natale-scarpa-291111247/)
 * **Location:** Rome, Italy
-
-```
-
-```
