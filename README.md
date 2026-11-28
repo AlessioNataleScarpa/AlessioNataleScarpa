@@ -1,6 +1,3 @@
-Ecco il tuo `README.md` aggiornato, formattato esattamente secondo lo stile del file originale. Ho aggiunto i due nuovi progetti nella sezione **Featured & Core Projects** (con i link diretti alle rispettive repository), inserito **Apache Lucene** nello stack *Data Engineering & Big Data* e rimosso i backtick finali rimasti per errore in fondo al file.
-
-```markdown
 # Hi there, I'm Alessio Natale Scarpa 👋
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/alessio-natale-scarpa-291111247/)
