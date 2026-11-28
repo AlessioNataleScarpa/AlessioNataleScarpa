@@ -1,3 +1,6 @@
+Ecco il tuo `README.md` aggiornato, formattato esattamente secondo lo stile del file originale. Ho aggiunto i due nuovi progetti nella sezione **Featured & Core Projects** (con i link diretti alle rispettive repository), inserito **Apache Lucene** nello stack *Data Engineering & Big Data* e rimosso i backtick finali rimasti per errore in fondo al file.
+
+```markdown
 # Hi there, I'm Alessio Natale Scarpa 👋
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/alessio-natale-scarpa-291111247/)
@@ -26,3 +29,90 @@ My work spans from designing production-ready LLM pipelines and autonomous multi
 **Languages & Frameworks:**
 ```text
 Python  •  C  •  Java  •  SQL  •  TypeScript / JavaScript  •  Bash
+
+```
+
+**AI, Machine Learning & Agentic Systems:**
+
+```text
+PyTorch  •  Keras  •  scikit-learn  •  LangChain  •  LangGraph  •  Hugging Face  •  ChromaDB  •  Model Context Protocol (MCP)
+
+```
+
+**Data Engineering & Big Data:**
+
+```text
+Pandas  •  NumPy  •  PostgreSQL  •  Apache Lucene  •  FastAPI  •  Docker  •  Linux
+
+```
+
+---
+
+### 🚀 Featured & Core Projects
+
+#### 🚑 [P.U.L.S.E. Lazio — AI Emergency Triage & Flow Optimization](https://github.com/AlessioNataleScarpa)
+
+> *Award-winning triage optimization system presented at the AI University Championship (Stage 5, Tor Vergata).*
+
+* **Description:** Predictive intake scoring, bed management, and clinical decision support to mitigate ER congestion.
+* **Tech Stack:** `Python` • `Predictive Modeling` • `Multi-Agent Systems` • `Explainable AI` • `FastAPI`
+
+---
+
+#### 📈 [FinAgent — Autonomous Financial Multi-Agent Analytics](https://github.com/AlessioNataleScarpa)
+
+> *Autonomous multi-agent framework pairing zero-shot foundation forecasting models with agentic reasoning.*
+
+* **Description:** Cyclic graph workflows with LangGraph and MCP, integrating **Chronos-Bolt** and **TimesFM 3.0** for automated trend extraction.
+* **Tech Stack:** `LangGraph` • `Model Context Protocol (MCP)` • `TimesFM` • `Chronos-Bolt` • `PyTorch`
+
+---
+
+#### 🚇 [Transit Route Engine — Graph Optimization & Choice Sets](https://github.com/AlessioNataleScarpa)
+
+> *M.Sc. research on large-scale timetable routing algorithms over GTFS data.*
+
+* **Description:** Benchmarking target-to-all backward **Connection Scan Algorithm (CSA)** vs. **Decoupled RAPTOR** for multimodal route choice sets.
+* **Tech Stack:** `Graph Theory` • `CSA` • `RAPTOR` • `GTFS Networks` • `Python` • `C++`
+
+---
+
+#### 🔍 [FactCheck-Agent — Multi-Hop Claim Verification Pipeline](https://github.com/AlessioNataleScarpa)
+
+> *Automated end-to-end fact verification system for deep hallucination mitigation.*
+
+* **Description:** Sub-claim breakdown, dense retrieval across vector stores, and multi-model consensus checks using Ollama & cloud LLMs.
+* **Tech Stack:** `LangChain` • `ChromaDB` • `Ollama` • `RAG` • `Python`
+
+---
+
+#### 📰 [Wikinews Full-Text Search Engine](https://github.com/Alessio-Pecilli/IDD-HW4)
+
+> *High-performance in-process search engine over 12,211 Italian Wikinews articles (590 MB NDJSON).*
+
+* **Description:** Custom 6-stage Italian NLP pipeline (`ElisionFilter`, `ItalianLightStemmer`) with BM25 ranking and 3x title boosting; indexed in ~20s (41 MB footprint) achieving **0.6 ms** avg query latency, **0.790 P@10**, **0.793 nDCG@10**, **0.975 MRR@10**, and validated by 31 JUnit 5 tests.
+* **Tech Stack:** `Java 21` • `Apache Lucene 10.6` • `BM25` • `Maven` • `JUnit 5`
+
+---
+
+#### 📂 [Dual-Index Local File Search Engine](https://github.com/AlessioNataleScarpa/Ingegneria-dei-Dati-Homework-3)
+
+> *Local `.txt` search engine featuring a dual-index architecture for independent filename and content querying.*
+
+* **Description:** Supports custom analyzers, Phrase, and Boolean queries; benchmarked indexing throughput, query latency, and disk footprint across **Cranfield**, **CISI**, and **20 Newsgroups** IR corpora.
+* **Tech Stack:** `Java 21` • `Apache Lucene` • `Information Retrieval` • `Maven`
+
+---
+
+### 📊 GitHub Analytics
+
+---
+
+### 📫 Let's Connect
+
+* **LinkedIn:** [https://www.linkedin.com/](https://www.linkedin.com/in/alessio-natale-scarpa-291111247/)
+* **Location:** Rome, Italy
+
+```
+
+```
